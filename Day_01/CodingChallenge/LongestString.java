@@ -9,7 +9,7 @@ public class LongestString {
         return max;
     }
     public static void main(String[] args) {
-        String[] flowers = {"Rose","Lotus","sunflower","daisy","Lily"};
+        String[] flowers = {"Man","Light","market","Lily","shopkeeper"};
         
         System.out.println("Length of the longest String is:" + longString(flowers));
     }
